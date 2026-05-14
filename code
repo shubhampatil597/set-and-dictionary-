@@ -1,0 +1,94 @@
+from array import *
+
+# 1. Sort a dictionary by value
+
+dict1 = {"a": 5, "b": 2, "c": 8}
+
+asc_order = dict(sorted(dict1.items(), key=lambda x: x[1]))
+print("Ascending:", asc_order)
+
+desc_order = dict(sorted(dict1.items(), key=lambda x: x[1], reverse=True))
+print("Descending:", desc_order)
+
+
+# 2. Check if a key already exists in a dictionary
+
+dict2 = {"name": "Shubh", "age": 18}
+
+check_key = input("Enter key: ")
+
+if check_key in dict2:
+    print("Key exists")
+else:
+    print("Key does not exist")
+
+
+# 3. Merge two Python dictionaries
+
+dict3 = {"x": 1, "y": 2}
+dict4 = {"z": 3, "w": 4}
+
+dict3.update(dict4)
+
+print("Merged Dictionary:", dict3)
+
+
+# 4. Add an item in a tuple
+
+tuple1 = (1, 2, 3)
+
+tuple1 = tuple1 + (4,)
+
+print("Updated Tuple:", tuple1)
+
+
+# 5. Create a tuple with different data types
+
+tuple2 = (10, "Hello", 3.5, True)
+
+print(tuple2)
+
+
+# 6. Sum all items in a list
+
+list1 = [10, 20, 30, 40]
+
+sum_list = sum(list1)
+
+print("Sum =", sum_list)
+
+
+# 7. Get the largest number from a list
+
+list2 = [5, 12, 8, 20, 3]
+
+largest_num = max(list2)
+
+print("Largest number =", largest_num)
+
+
+# 8. Add member(s) in a set
+
+set1 = {1, 2, 3}
+
+set1.add(4)
+set1.update([5, 6])
+
+print(set1)
+
+
+# 9. Reverse the order of items in an array
+
+array1 = array('i', [1, 2, 3, 4, 5])
+
+array1.reverse()
+
+print(array1)
+
+
+# 10. Create an array of 5 integers and display items using indexes
+
+array2 = array('i', [10, 20, 30, 40, 50])
+
+for index in range(5):
+    print("Element at index", index, "=", array2[index])
